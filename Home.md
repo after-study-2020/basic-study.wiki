@@ -15,3 +15,4 @@
 | [baekCo](https://github.com/baekCode)   | 설명 할 수 있을 정도로 자바스크립트 공부를 하고 내가 코딩한 코드를 설명 할 수 있게 하는것 그리고 최종 목표는 **프론트엔드 취업** |
 | [송창석](https://github.com/songcs0329) | 내가 작성한 코드들을 다른사람들이 보면 이해하기 쉽도록 작성하는것! 프로트엔드 이직! |
 | [박수정](https://github.com/twilight92) |                                                              |
+| [함주현](https://github.com/orgs/after-study-2020/people/juhyunham) |                                                                                                                              |

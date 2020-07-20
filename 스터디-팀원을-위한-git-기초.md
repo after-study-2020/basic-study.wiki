@@ -73,4 +73,41 @@ git commit [옵션] '커밋메세지' : 스테이지에 올라간 것을 스냅�
 
 (기본적인 터미널 명령어는 아셔야 합니다)
 
+방과 후 스터디 팀 git 브랜치 전략과 동일한 내용 [git 브랜치 전략 바로가기](https://github.com/after-study-2020/basic-study/wiki/git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+
+1. 원격저장소의 내용들을 저장할 위치로 이동해줍니다.
+
+   `git clone https://github.com/after-study-2020/basic-study.git`  본인 pc로 저장소 복사
+
+   github에 있던 파일들이 보여야 합니다.
+
+2. 개인 브랜치를 만듭니다.
+
+   `git branch 브랜치명(영문)`
+
+   예) git branch study
+
+   라고 한다면 git branch 로 브랜치를 확인하면 master 와 study 브랜치가 있어야 합니다.
+
+3. 만든 개인 브랜치로 이동합니다.
+
+   `git checkout 브랜치명`
+
+4. 개인 브랜치로 이동했으니 해당 주차에서 본인 이름으로 된 폴더를 생성해서 작성해주세요.
+
+5. 작업물을 개인 브랜치에서 개인 브랜치로 올려주세요.
+
+   예) index.js 라는 파일을 생성하고 작업을 했다면 (현재 개인 브랜치로 checkout 된상태)
+
+   `git add index.js` (디렉토리 루트가 같다고 가정) 파일을 git 스테이지에 추가 합니다.
+
+   `git commit -m '커밋내용작성'` 커밋 내용을 작성합니다.
+
+   중요, `git push origin 개인브랜치명` 으로 push 해주세요.
+
+   **절대 git push origin master 하시면 안됩니다.**
+
+6. 공부&작성이 완료가 된다면 제가 확인 후 최종 피드백과 함께 master 브랜치로 Pull request 하는법을 알려드리겠습니다.
+
+
 

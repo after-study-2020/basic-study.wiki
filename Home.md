@@ -4,6 +4,7 @@
 
 | 참고                    |
 | --------------------------------------- | 
+| [스터디 팀원을 위한 git 기초](https://github.com/after-study-2020/basic-study/wiki/git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5) |
 | [git 브랜치 전략 바로가기](https://github.com/after-study-2020/basic-study/wiki/git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5) |
 
 ### ✏️ 스터디 팀원의 목표

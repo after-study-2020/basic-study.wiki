@@ -64,9 +64,7 @@ github 리모트서버에 있는 최신 파일을 pull 받아서 local 에도 �
 
    `git merge master`
 
-5. 정상적으로 합쳐졌습니다. 추가된 내용을 git add 하여 올립니다.
-
-   `git add *`  스테이지 올림
+5. 정상적으로 합쳐졌습니다. 합쳐진 내용에 따른 커밋을 하고 push 해줍시다.
 
    `git commit -m 'merge에 관한 커밋내용 작성'`
 

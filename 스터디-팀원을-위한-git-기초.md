@@ -73,6 +73,10 @@ git commit [옵션] '커밋메세지' : 스테이지에 올라간 것을 스냅�
 
 (기본적인 터미널 명령어는 아셔야 합니다)
 
+- 먼저 git 소프트웨어를 설치를 해줍니다. https://git-scm.com/downloads
+- git 설치가 되었다고 가정하고 아래와 같이 진행합니다.
+
+
 방과 후 스터디 팀 git 브랜치 전략과 동일한 내용 [git 브랜치 전략 바로가기](https://github.com/after-study-2020/basic-study/wiki/git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 1. 원격저장소의 내용들을 저장할 위치로 이동해줍니다.

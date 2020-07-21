@@ -8,7 +8,7 @@ git 은 버전을 관리 해주는 소프트웨어 입니다.
 
 단순하게 DVCS (Distributed Version Control Systems) 분산 버전 관리, 
 
-스냅샷으로 이루어진 포인트로 분산하여 버전 관리 하는 소프트웨어 입니다.
+즉, git은 버전 관리 하는 소프트웨어 입니다.
 
 
 <br>
